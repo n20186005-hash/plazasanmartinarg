@@ -1,13 +1,14 @@
+---
+import { forecastUrl } from '../lib/weather';
+---
 <section id="clima" class="section section-sand">
   <div class="shell">
-    <div class="section-head"><div><span class="section-kicker">Tiempo en Córdoba</span><h2>Pronóstico para planificar el paseo</h2></div><p class="section-intro">Estimación meteorológica para las coordenadas de la plaza, no una medición dentro del paseo. Comprobá las <a href="https://www.smn.gob.ar/">alertas del Servicio Meteorológico Nacional</a> antes de salir.</p></div>
-    <div class="weather-card" data-weather-root>
-      <div class="weather-top"><div class="weather-now" data-weather-now></div><ul class="weather-days" data-weather-days></ul></div>
-      <div class="weather-advice" data-weather-advice></div>
-      <p class="weather-note" data-weather-note role="status" aria-live="polite">Consultando pronóstico…</p>
+    <div class="section-head">
+      <div><span class="section-kicker">Tiempo en Córdoba</span><h2>Pronóstico para planificar el paseo</h2></div>
+      <p class="section-intro">Buscá Córdoba Capital en el Servicio Meteorológico Nacional y revisá los avisos antes de salir.</p>
     </div>
-    <p class="weather-note">Fuente: <a href="https://open-meteo.com/">Open-Meteo</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Información orientativa, sin garantía de condiciones ni alertas en tiempo real.</p>
-    <noscript><p class="weather-note">Activá JavaScript para consultar el pronóstico. Podés consultar el tiempo y las alertas en el Servicio Meteorológico Nacional.</p></noscript>
+    <div class="weather-card">
+      <p><a href={forecastUrl} rel="noreferrer">Abrir el pronóstico oficial del Servicio Meteorológico Nacional ↗</a></p>
+    </div>
   </div>
-  <script is:inline src="/weather.js"></script>
 </section>

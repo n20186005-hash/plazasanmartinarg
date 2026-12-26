@@ -7,11 +7,11 @@ const base = Astro.site ? Astro.site.href.replace(/\/$/, '') : 'https://plazasan
 const here = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : Astro.url.pathname;
 
 const faq = [
-  { q: '¿El pronóstico mide el tiempo dentro de la plaza?', a: 'No. Es una estimación de Open-Meteo para las coordenadas de la plaza en Córdoba, Argentina. No es una estación meteorológica instalada allí ni un servicio de alertas.' },
-  { q: '¿Cuándo se actualiza el pronóstico?', a: 'La página consulta el pronóstico al abrirse. La respuesta puede reutilizarse durante unos diez minutos. Mostramos la hora de consulta en hora de Córdoba; eso no equivale a la hora de una observación local.' },
+  { q: '¿El pronóstico mide el tiempo dentro de la plaza?', a: 'El enlace lleva al pronóstico oficial para buscar Córdoba Capital. La plaza no dispone de una estación de medición propia en esta guía.' },
+  { q: '¿Cuándo se actualiza el pronóstico?', a: 'El Servicio Meteorológico Nacional muestra la hora de la actualización en su sitio.' },
   { q: '¿La probabilidad de lluvia garantiza que va a llover?', a: 'No. Es una estimación que puede cambiar. Consultá las alertas del Servicio Meteorológico Nacional y las condiciones del día antes de decidir el paseo.' },
   { q: '¿Qué ropa llevo?', a: 'Decidí según la temperatura, el viento y la lluvia previstos. Llevá capas si cambia la temperatura, agua y protección solar si hace calor, y reconsiderá el paseo si hay una alerta o tormenta.' },
-  { q: '¿Qué hago si no aparece el clima?', a: 'Si no podemos cargar datos válidos, mostramos un aviso de indisponibilidad en lugar de cifras antiguas. Consultá el Servicio Meteorológico Nacional y volvé a intentarlo más tarde.' }
+  { q: '¿Qué hago si no aparece el clima?', a: 'Consultá el Servicio Meteorológico Nacional desde el enlace de esta página y buscá Córdoba Capital.' }
 ];
 
 const breadcrumbJsonLd = {
@@ -50,7 +50,7 @@ const faqJsonLd = {
     <header class="subpage-hero">
       <span class="eyebrow">Clima y temporada</span>
       <h1>Clima en Plaza San Martín (Córdoba)</h1>
-      <p class="lede">Consultá la estimación para las coordenadas de la plaza y ajustá el paseo al tiempo del día. El pronóstico no garantiza condiciones ni sustituye las alertas oficiales.</p>
+      <p class="lede">Consultá la previsión oficial para Córdoba Capital y ajustá el paseo al tiempo del día. El pronóstico no garantiza condiciones ni sustituye las alertas oficiales.</p>
     </header>
   </div>
 
